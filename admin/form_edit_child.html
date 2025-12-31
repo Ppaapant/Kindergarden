@@ -1,0 +1,30 @@
+<?php
+// Перевіряємо чи передано ID через GET, якщо так - одразу перенаправляємо на script_edit_step2.php
+if (isset($_GET['id']) && !empty($_GET['id']) && is_numeric($_GET['id'])) {
+    // Якщо ID передано через GET, одразу відправляємо на обробку
+    header('Location: script_edit_step2.php?id=' . intval($_GET['id']));
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редагування даних</title>
+    <link rel="stylesheet" href="css/form_edit_child.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Редагування даних дитини</h3>
+        <form action="script_edit_step2.php" method="post" id="editForm">
+            <div class="form-group">
+                <label>Введіть ID дитини для редагування:</label>
+                <input type="text" name="id_to_edit" id="id_to_edit" size="30" required>
+            </div>
+            <button type="submit" class="btn-submit">Редагувати!</button>
+        </form>
+        <a href="dashboard_director.php" class="btn-back">На головну</a>
+    </div>
+</body>
+</html>

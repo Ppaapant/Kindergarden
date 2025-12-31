@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додавання дитини</title>
+    <link rel="stylesheet" href="css/form_add_child.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Реєстрація нової дитини</h3>
+        <form method="post" action="script_add_child.php">
+            <div class="form-group">
+                <label>ID Дитини (напр. 2001):</label>
+                <input name="ID_Dytyny" type="text" size="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Прізвище:</label>
+                <input name="Prizvyshche" type="text" size="30" required>
+            </div>
+
+            <div class="form-group">
+                <label>Ім'я:</label>
+                <input name="Imya" type="text" size="30" required>
+            </div>
+
+            <div class="form-group">
+                <label>Дата народження (YYYY-MM-DD):</label>
+                <input name="Data_Narodzhennya" type="text" value="2019-01-01" size="15" required>
+            </div>
+
+            <div class="form-group">
+                <label>Стать (Ч або Ж):</label>
+                <input name="Stat" type="text" size="2" required>
+            </div>
+
+            <div class="form-group">
+                <label>Дата вступу (YYYY-MM-DD):</label>
+                <input name="Data_Vstupu" type="text" value="2023-09-01" size="15" required>
+            </div>
+
+            <div class="form-group">
+                <label>Батьки (ПІБ):</label>
+                <input name="Imya_Batkiv" type="text" size="40" required>
+            </div>
+
+            <div class="form-group">
+                <label>Телефон батьків:</label>
+                <input name="Telefon_Batkiv" type="text" size="20" required>
+            </div>
+
+            <div class="form-group">
+                <label>ID Групи (напр. G001, G002):</label>
+                <input name="ID_Grupy" type="text" value="G001" size="10" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Зареєструвати</button>
+        </form>
+        <a href="dashboard_director.php" class="btn-back">На головну</a>
+    </div>
+</body>
+</html>
